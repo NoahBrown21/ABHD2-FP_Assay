@@ -15,9 +15,9 @@ Experiments within the ELN are identified using the following key:
 2. Underscore
 3. The ABHD protein being tested (ABHD14B), if applicable 
 4. underscore
-5. fluorogenic substarte 
+5. fluorogenic substarte, if applicable
 6. Underscore
-7. General method
+7. General method/ type of experiment
 8. Underscore 
 9. The repeat number (03)
 
